@@ -1,0 +1,101 @@
+Serial_Number,IQ,CGPA,Placed,Predicted_Placement,Classification,Actual_Status,Result
+1,131,8.57,1,1,Placed,Placed,Correct
+2,94,8.8,1,0,Not Placed,Placed,Incorrect
+3,140,7.81,1,1,Placed,Placed,Correct
+4,100,8.85,1,0,Not Placed,Placed,Incorrect
+5,103,7.47,1,1,Placed,Placed,Correct
+6,82,7.61,1,1,Placed,Placed,Correct
+7,101,7.14,1,1,Placed,Placed,Correct
+8,132,5.13,1,1,Placed,Placed,Correct
+9,81,5.54,1,1,Placed,Placed,Correct
+10,109,5.16,1,1,Placed,Placed,Correct
+11,117,8.18,1,1,Placed,Placed,Correct
+12,81,6.57,1,1,Placed,Placed,Correct
+13,143,7.54,0,1,Placed,Not Placed,Incorrect
+14,139,9.54,1,0,Not Placed,Placed,Incorrect
+15,100,6.25,1,1,Placed,Placed,Correct
+16,112,7.05,0,1,Placed,Not Placed,Incorrect
+17,137,8.78,1,1,Placed,Placed,Correct
+18,101,6.14,1,1,Placed,Placed,Correct
+19,128,5.38,1,1,Placed,Placed,Correct
+20,138,6.45,1,1,Placed,Placed,Correct
+21,121,5.81,1,1,Placed,Placed,Correct
+22,139,9.65,1,0,Not Placed,Placed,Incorrect
+23,94,9.04,1,0,Not Placed,Placed,Incorrect
+24,141,8.17,1,1,Placed,Placed,Correct
+25,141,9.36,1,0,Not Placed,Placed,Incorrect
+26,126,9.02,1,0,Not Placed,Placed,Incorrect
+27,141,5.93,1,1,Placed,Placed,Correct
+28,130,9.46,1,0,Not Placed,Placed,Incorrect
+29,134,7.7,1,1,Placed,Placed,Correct
+30,143,9.04,1,0,Not Placed,Placed,Incorrect
+31,82,9.48,0,0,Not Placed,Not Placed,Correct
+32,130,6.59,1,1,Placed,Placed,Correct
+33,86,5.55,1,1,Placed,Placed,Correct
+34,100,6.14,1,1,Placed,Placed,Correct
+35,118,7.14,1,1,Placed,Placed,Correct
+36,97,9.09,1,0,Not Placed,Placed,Incorrect
+37,83,9.3,1,0,Not Placed,Placed,Incorrect
+38,139,5.03,1,1,Placed,Placed,Correct
+39,93,7.55,1,1,Placed,Placed,Correct
+40,88,7.09,0,1,Placed,Not Placed,Incorrect
+41,132,6.11,1,1,Placed,Placed,Correct
+42,81,5.6,0,1,Placed,Not Placed,Incorrect
+43,139,6.69,1,1,Placed,Placed,Correct
+44,150,9.71,1,0,Not Placed,Placed,Incorrect
+45,123,6.62,1,1,Placed,Placed,Correct
+46,87,7.59,1,1,Placed,Placed,Correct
+47,126,8.52,1,1,Placed,Placed,Correct
+48,114,6.82,1,1,Placed,Placed,Correct
+49,115,9.86,1,0,Not Placed,Placed,Incorrect
+50,129,9.81,1,0,Not Placed,Placed,Incorrect
+51,83,6.26,1,1,Placed,Placed,Correct
+52,81,7.49,1,1,Placed,Placed,Correct
+53,85,6.5,1,1,Placed,Placed,Correct
+54,133,6.42,1,1,Placed,Placed,Correct
+55,83,5.18,1,1,Placed,Placed,Correct
+56,133,8.05,1,1,Placed,Placed,Correct
+57,142,7.51,1,1,Placed,Placed,Correct
+58,97,5.26,1,1,Placed,Placed,Correct
+59,123,6.39,1,1,Placed,Placed,Correct
+60,113,9.54,1,0,Not Placed,Placed,Incorrect
+61,141,6.2,1,1,Placed,Placed,Correct
+62,93,5.72,1,1,Placed,Placed,Correct
+63,127,7.45,1,1,Placed,Placed,Correct
+64,94,9.93,1,0,Not Placed,Placed,Incorrect
+65,141,6.21,1,1,Placed,Placed,Correct
+66,119,8.36,1,1,Placed,Placed,Correct
+67,132,8.81,1,0,Not Placed,Placed,Incorrect
+68,103,6.19,1,1,Placed,Placed,Correct
+69,105,8.64,1,0,Not Placed,Placed,Incorrect
+70,139,6.84,1,1,Placed,Placed,Correct
+71,120,8.16,1,1,Placed,Placed,Correct
+72,108,8.17,1,1,Placed,Placed,Correct
+73,94,7.68,1,1,Placed,Placed,Correct
+74,124,5.45,1,1,Placed,Placed,Correct
+75,144,9.18,1,0,Not Placed,Placed,Incorrect
+76,150,6.6,0,1,Placed,Not Placed,Incorrect
+77,88,5.93,1,1,Placed,Placed,Correct
+78,80,5.2,1,1,Placed,Placed,Correct
+79,87,7.95,1,1,Placed,Placed,Correct
+80,142,8.39,1,1,Placed,Placed,Correct
+81,90,5.08,1,1,Placed,Placed,Correct
+82,87,7.56,1,1,Placed,Placed,Correct
+83,114,6.13,1,1,Placed,Placed,Correct
+84,114,8.23,1,1,Placed,Placed,Correct
+85,112,5.87,1,1,Placed,Placed,Correct
+86,84,8.45,1,0,Not Placed,Placed,Incorrect
+87,120,6.93,1,1,Placed,Placed,Correct
+88,107,9.68,1,0,Not Placed,Placed,Incorrect
+89,86,5.69,1,1,Placed,Placed,Correct
+90,91,6.71,1,1,Placed,Placed,Correct
+91,113,5.57,1,1,Placed,Placed,Correct
+92,112,9.62,1,0,Not Placed,Placed,Incorrect
+93,127,9.39,1,0,Not Placed,Placed,Incorrect
+94,102,6.29,1,1,Placed,Placed,Correct
+95,141,8.3,1,1,Placed,Placed,Correct
+96,116,9.09,1,0,Not Placed,Placed,Incorrect
+97,123,7.78,1,1,Placed,Placed,Correct
+98,114,7.65,1,1,Placed,Placed,Correct
+99,144,6.21,1,1,Placed,Placed,Correct
+100,126,5.47,1,1,Placed,Placed,Correct
